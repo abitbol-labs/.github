@@ -19,7 +19,21 @@ Our projects explore modern software architecture through hands-on implementatio
 
 ### [Ticket Desk](https://github.com/abitbol-labs/ticket-desk)
 
-A backend ticket management system exploring REST API design, workflow management, persistence, automated testing, and containerized deployment.
+An API-first approval workflow service demonstrating
+modern Python backend engineering and application architecture.
+
+**Engineering highlights:**
+
+- REST API design with FastAPI
+- State management and lifecycle enforcement
+- Transactional persistence with PostgreSQL
+- Concurrency-safe state transitions
+- Database migrations with Alembic
+- Automated testing and static type checking
+- Docker and Kubernetes deployment
+- CI/CD automation
+
+**Status:** Experimental v0.1 milestone completed.
 
 ## Technology Stack
 

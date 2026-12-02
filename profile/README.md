@@ -3,7 +3,8 @@
 
 **Small applications. Real engineering patterns.**
 
-Abitbol Labs is an independent software engineering lab focused on designing and building practical, reliable, and maintainable software systems.
+Abitbol Labs is an independent software engineering lab
+founded and maintained by [Lior Abitbol](https://github.com/LiorAbitbol).
 
 Our projects explore modern software architecture through hands-on implementation, experimentation, and engineering best practices.
 
